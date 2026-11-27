@@ -1,0 +1,23 @@
+# Correlación
+# Importar datos de altura y diametro
+
+erupciones <- data("faithful")
+
+# Crear un grafico base a revisar el comportamiento
+# de las dos variables numericas
+
+plot(erupciones$waiting, erupciones$eruptions,
+     xlab = "Tiempo de espera (min)"
+     ylab = "Duración de la erupción (min)"
+     pch = 19, col = "green")
+
+# Conocer el rango del tiempo
+range(erupciones$waiting)
+
+# Conocer el rango de la erupción
+range(erupciones$eruptions)
+
+boxplot(erupciones$eruptions)
+fivenum(erupciones$eruptions)
+
+cor.test(erupciones$eruptions, erupciones$waiting)x
